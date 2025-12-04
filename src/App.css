@@ -1,0 +1,27 @@
+/* Gradient text for Hero App or active links */
+.text-gradient {
+  background: linear-gradient(125.07deg, rgba(99, 46, 227, 1), rgba(159, 98, 242, 1) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Gradient background for button */
+.btn-gradient {
+  background: linear-gradient(125.07deg, rgba(99, 46, 227, 1), rgba(159, 98, 242, 1) 100%);
+  color: white;
+}
+
+/* Footer background */
+.bg-footer {
+  background: rgba(0, 25, 49, 1);
+}
+
+/* Text color: almost white */
+.text-almost-white {
+  color: rgba(250, 250, 250, 1);
+}
+
+/* Header background with linear gradient */
+.bg-header {
+  background: var(--Linear, linear-gradient(125.07deg, rgba(99, 46, 227, 1), rgba(159, 98, 242, 1) 100%), rgba(0, 0, 0, 0.2));
+}

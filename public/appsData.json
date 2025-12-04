@@ -1,0 +1,138 @@
+[
+  {
+    "id": 1,
+    "name": "Facebook",
+    "category": "Social Media",
+    "image": "https://i.ibb.co/8YhF0t0/facebook.png",
+    "rating": 4.8,
+    "downloads": "5B+",
+    "price": 0,
+    "tags": ["Chat", "Feed", "Groups"],
+    "description": "Facebook is a social networking platform that allows users to share updates, photos, and connect with friends and communities.",
+    "features": {
+      "ui": 9.2,
+      "privacy": 8.0,
+      "performance": 8.5,
+      "support": 8.8
+    }
+  },
+  {
+    "id": 2,
+    "name": "Instagram",
+    "category": "Social Media",
+    "image": "https://i.ibb.co/5k9NnXp/instagram.png",
+    "rating": 4.9,
+    "downloads": "3B+",
+    "price": 0,
+    "tags": ["Photos", "Reels", "Stories"],
+    "description": "Instagram lets users share photos, reels and connect with followers through visual content.",
+    "features": {
+      "ui": 9.5,
+      "privacy": 8.3,
+      "performance": 9.0,
+      "support": 8.7
+    }
+  },
+  {
+    "id": 3,
+    "name": "Snapchat",
+    "category": "Social Media",
+    "image": "https://i.ibb.co/BrfW6rH/snapchat.png",
+    "rating": 4.7,
+    "downloads": "1B+",
+    "price": 0,
+    "tags": ["Snaps", "Stories", "Filters"],
+    "description": "Snapchat offers disappearing messages, AR filters, and fun visual communication.",
+    "features": {
+      "ui": 9.0,
+      "privacy": 8.1,
+      "performance": 8.2,
+      "support": 8.0
+    }
+  },
+  {
+    "id": 4,
+    "name": "Twitter",
+    "category": "Social Media",
+    "image": "https://i.ibb.co/4SLnCwG/twitter.png",
+    "rating": 4.6,
+    "downloads": "1B+",
+    "price": 0,
+    "tags": ["X", "Posts", "Trends"],
+    "description": "Twitter allows users to share thoughts through posts and stay updated with global trends.",
+    "features": {
+      "ui": 8.7,
+      "privacy": 8.4,
+      "performance": 8.8,
+      "support": 8.2
+    }
+  },
+  {
+    "id": 5,
+    "name": "TikTok",
+    "category": "Social Media",
+    "image": "https://i.ibb.co/8rtvFsx/tiktok.png",
+    "rating": 4.9,
+    "downloads": "3B+",
+    "price": 0,
+    "tags": ["Videos", "Trends", "Music"],
+    "description": "TikTok is a short-video platform offering creative tools and viral content.",
+    "features": {
+      "ui": 9.3,
+      "privacy": 7.9,
+      "performance": 9.2,
+      "support": 8.1
+    }
+  },
+  {
+    "id": 6,
+    "name": "WhatsApp",
+    "category": "Messaging",
+    "image": "https://i.ibb.co/8j7JZmw/whatsapp.png",
+    "rating": 4.8,
+    "downloads": "5B+",
+    "price": 0,
+    "tags": ["Chat", "Call", "Groups"],
+    "description": "WhatsApp provides secure messaging, voice calls, and group communication.",
+    "features": {
+      "ui": 8.8,
+      "privacy": 9.5,
+      "performance": 9.0,
+      "support": 9.1
+    }
+  },
+  {
+    "id": 7,
+    "name": "Telegram",
+    "category": "Messaging",
+    "image": "https://i.ibb.co/Y3g9Hjm/telegram.png",
+    "rating": 4.7,
+    "downloads": "1B+",
+    "price": 0,
+    "tags": ["Secure", "Cloud Chat", "Channels"],
+    "description": "Telegram offers secure cloud-based messaging and high-capacity channels.",
+    "features": {
+      "ui": 8.5,
+      "privacy": 9.3,
+      "performance": 8.9,
+      "support": 8.4
+    }
+  },
+  {
+    "id": 8,
+    "name": "YouTube",
+    "category": "Video Platform",
+    "image": "https://i.ibb.co/d7ZZXhs/youtube.png",
+    "rating": 4.8,
+    "downloads": "10B+",
+    "price": 0,
+    "tags": ["Videos", "Shorts", "Streaming"],
+    "description": "YouTube is the largest video platform for content creators and viewers.",
+    "features": {
+      "ui": 9.1,
+      "privacy": 8.2,
+      "performance": 9.4,
+      "support": 9.0
+    }
+  }
+]
